@@ -27,3 +27,11 @@ QEMU raspi3 model support hardware.
 0x300000　-           あき
 ```
 
+EL
+```
+EL3 使わない
+EL2 使わない
+EL1 カーネル
+EL0 ユーザータスク
+```
+
