@@ -35,3 +35,6 @@ EL1 カーネル
 EL0 ユーザータスク
 ```
 
+レジスタ
+ https://github.com/msperl/rpi-registers
+　　https://elinux.org/BCM2835_registers
