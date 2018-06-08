@@ -10,6 +10,7 @@ QEMU raspi3 model support hardware.
 * gpio 使ってみた
 * sdhci 使ってみた
 * sdhost 使ってみた
+* mmu
 
 メモリマップ案
 
@@ -38,3 +39,21 @@ EL0 ユーザータスク
 レジスタ
  https://github.com/msperl/rpi-registers
 　　https://elinux.org/BCM2835_registers
+
+
+SDIO on QEMU
+
+```
+ TYPE_SDIO_CARD 追加した   TYP_SD_CARDと並列の位置
+　　EMMCにSDIOカードを接続
+ sd_bus カードがSDIOならSDIOのオブジェクトとして扱うようにした。
+ CMD5  何かしらお応答を返す
+ CMD3  RCAを返す
+ CMD7  カードを選択
+ CCCR  初期値を設定
+ CIS
+ FBR
+ CMD52
+ CMD53
+ SDHOSTにSDカードを接続
+```
